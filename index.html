@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mô hình in 3D — Mô Hình in 3D Cao Cấp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#home">Bỏ qua điều hướng</a>
+
+    <header class="nav" id="top">
+      <div class="nav__top">
+        <div class="container nav__topInner">
+          <a class="logo" href="#home" aria-label="Mô hình in 3D — Mô Hình in 3D Cao Cấp">
+            <span class="logo__mark"></span>
+            <span class="logo__text">Mô hình in 3D — Mô Hình in 3D Cao Cấp</span>
+          </a>
+
+          <div class="nav__actions">
+            <button class="btn btn--glass btn--sm" type="button" data-register>Đăng ký</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-login>Đăng nhập</button>
+            <button class="btn btn--ghost btn--sm is-hidden" type="button" data-open-admin>Admin</button>
+            <button class="icon-btn icon-btn--cart" type="button" data-open-cart aria-label="Mở giỏ hàng">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="badge" data-cart-count>0</span>
+            </button>
+            <div class="cart-label">Giỏ hàng</div>
+            <button class="burger" type="button" aria-label="Mở menu" aria-expanded="false" data-burger>
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav__bottom">
+        <div class="container nav__bottomInner">
+          <nav class="subnav" aria-label="Điều hướng">
+            <a class="subnav__link" href="#home">TRANG CHỦ</a>
+            <a class="subnav__link" href="#figures">MÔ HÌNH</a>
+            <a class="subnav__link" href="#figures">DRAGON BALL</a>
+            <a class="subnav__link" href="#contact">LIÊN HỆ</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero--banner" id="home">
+        <div class="container">
+          <div class="db-banner" data-reveal>
+            <div class="db-banner__glow" aria-hidden="true"></div>
+            <div class="db-banner__content">
+              <div class="db-banner__kicker">Mô hình</div>
+              <div class="db-banner__title">DRAGON BALL</div>
+              <div class="db-banner__sub">Cao cấp • Sưu tầm • Fan đích thực</div>
+              <div class="db-banner__cta">
+                <a class="btn btn--primary" href="#figures">Xem sản phẩm</a>
+                <a class="btn btn--glass" href="#contact">Liên hệ</a>
+              </div>
+            </div>
+            <div class="db-banner__art" aria-hidden="true">
+              <img class="db-banner__img db-banner__img--l" src="./kid-goku-gay-nhu-y.png" alt="" loading="eager" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1526401485004-2aa7b75d32d9?auto=format&fit=crop&w=1200&q=80'" />
+              <img class="db-banner__img db-banner__img--c" src="./goku-super-saiyan.jpg" alt="" loading="eager" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1626111255200-7e5ae049631b?auto=format&fit=crop&w=1200&q=80'" />
+              <img class="db-banner__img db-banner__img--r" src="./bo-mini-goku.png" alt="" loading="eager" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1612197527762-0f6b9a07f66f?auto=format&fit=crop&w=1200&q=80'" />
+            </div>
+          </div>
+        </div>
+        <div class="hero__bg" aria-hidden="true"></div>
+      </section>
+
+      <section class="section" id="figures">
+        <div class="container">
+          <div class="section__head" data-reveal>
+            <h2 class="section__title">Mô hình Dragon Ball</h2>
+            <p class="section__desc">
+              Bộ sưu tập Dragon Ball theo phong cách premium, tối ưu cho fan sưu tầm.
+            </p>
+          </div>
+          <div class="grid" id="productGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section__head" data-reveal>
+            <h2 class="section__title">Liên hệ</h2>
+            <p class="section__desc">
+              Gửi thông tin để được tư vấn mẫu figure, pre-order hoặc combo sưu tầm.
+            </p>
+          </div>
+
+          <div class="contact">
+            <form
+              class="card form"
+              id="contactForm"
+              action="https://formsubmit.co/taikhoanff2022@gmail.com"
+              method="POST"
+              target="contact_iframe"
+              novalidate
+              data-reveal
+            >
+              <input type="hidden" name="_subject" value="Liên hệ từ website Mô hình in 3D — Mô Hình in 3D Cao Cấp" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="_url" id="contactUrl" value="" />
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Họ và tên</span>
+                  <input class="field__input" name="fullName" type="text" placeholder="Nhập họ tên" autocomplete="name" />
+                  <span class="field__error" data-error-for="fullName"></span>
+                </label>
+                <label class="field">
+                  <span class="field__label">Email</span>
+                  <input class="field__input" name="email" type="email" placeholder="ban@email.com" autocomplete="email" />
+                  <span class="field__error" data-error-for="email"></span>
+                </label>
+              </div>
+
+              <label class="field">
+                <span class="field__label">Nội dung</span>
+                <textarea class="field__input field__input--area" name="message" rows="5" placeholder="Bạn đang tìm mẫu figure nào?"></textarea>
+                <span class="field__error" data-error-for="message"></span>
+              </label>
+
+              <button class="btn btn--primary btn--block" type="submit">
+                Gửi tin nhắn
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+
+              <div class="form__note">
+                Không cần backend. Form gửi trực tiếp qua dịch vụ email.
+              </div>
+            </form>
+            <iframe name="contact_iframe" title="Liên hệ" style="display:none"></iframe>
+
+            <aside class="card info" data-reveal>
+              <div class="info__title">Thông tin liên hệ</div>
+              <div class="info__items">
+                <a class="info__item" href="mailto:taikhoanff2022@gmail.com">
+                  <i class="fa-solid fa-envelope"></i>
+                  <span>taikhoanff2022@gmail.com</span>
+                </a>
+                <a class="info__item" href="tel:0904956291">
+                  <i class="fa-solid fa-phone"></i>
+                  <span>0904956291</span>
+                </a>
+                <a class="info__item" href="https://zalo.me/0904956291" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-solid fa-comment-dots"></i>
+                  <span>Zalo: 0904956291</span>
+                </a>
+                <div class="info__item">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <span>Phong lạc 2, Nam Giang, Thọ Xuân, Thanh Hóa</span>
+                </div>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="info__title">Mạng xã hội</div>
+              <div class="social">
+                <a class="social__link" href="https://www.facebook.com/van.manh.918568" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a class="social__link" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a class="social__link" href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                  <i class="fa-brands fa-tiktok"></i>
+                </a>
+        
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <span class="logo__mark"></span>
+            <span class="logo__text">Mô hình in 3D — Mô Hình in 3D Cao Cấp</span>
+          </div>
+          <div class="footer__copy">© <span id="year"></span> Mô hình in 3D — Mô Hình in 3D Cao Cấp. Bảo lưu mọi quyền.</div>
+          <div class="social footer__social">
+            <a class="social__link" href="https://www.facebook.com/van.manh.918568" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="social__link" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a class="social__link" href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          
+            <a class="social__link social__link--wide" href="https://zalo.me/0904956291" target="_blank" rel="noopener noreferrer" aria-label="Zalo 0904956291">
+              <i class="fa-solid fa-comment-dots"></i>
+              <span>Zalo 0904956291</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <div class="footer__title">Nhận tin</div>
+          <form class="newsletter" id="newsletterForm">
+            <input class="newsletter__input" type="email" name="newsEmail" placeholder="Địa chỉ email" autocomplete="email" />
+            <button class="btn btn--glass btn--sm" type="submit">Đăng ký</button>
+          </form>
+          <div class="footer__hint">Nhận thông báo về drop mới và ưu đãi.</div>
+        </div>
+
+        <div class="footer__col">
+          <div class="footer__title">Liên kết nhanh</div>
+          <div class="footer__links">
+            <a href="#figures">Mô hình</a>
+            <a href="#contact">Liên hệ</a>
+            <a href="#top">Lên đầu trang</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="notice" id="notice" aria-hidden="true">
+      <div class="notice__backdrop" data-close-notice></div>
+      <div class="notice__panel" role="dialog" aria-modal="true" aria-label="Chú ý">
+        <div class="notice__head">
+          <div class="notice__title">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span>Chú ý</span>
+          </div>
+          <button class="icon-btn" type="button" data-close-notice aria-label="Đóng">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="notice__body" id="noticeText"></div>
+        <div class="notice__actions">
+          <button class="btn btn--primary btn--block" type="button" data-close-notice>Đã hiểu</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart" id="cart" aria-hidden="true">
+      <div class="cart__backdrop" data-close-cart></div>
+      <div class="cart__panel" role="dialog" aria-modal="true" aria-label="Giỏ hàng">
+        <div class="cart__head">
+          <div class="cart__title">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span>Giỏ hàng</span>
+          </div>
+          <button class="icon-btn" type="button" data-close-cart aria-label="Đóng giỏ hàng">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="cart__body">
+          <div class="cart__empty" id="cartEmpty">
+            <div class="cart__emptyIcon"><i class="fa-solid fa-star"></i></div>
+            <div class="cart__emptyTitle">Giỏ hàng trống</div>
+            <div class="cart__emptyText">Thêm mô hình để bắt đầu sưu tầm.</div>
+            <a class="btn btn--primary btn--block" href="#figures" data-close-cart>Mua mô hình</a>
+          </div>
+
+          <div class="cart__items" id="cartItems"></div>
+        </div>
+
+        <div class="cart__foot">
+          <div class="cart__total">
+            <span>Tổng</span>
+            <strong id="cartTotal">0 ₫</strong>
+          </div>
+          <button class="btn btn--primary btn--block" type="button" id="checkoutBtn">
+            Thanh toán
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+          <div class="cart__fineprint">Thanh toán chuyển khoản qua VietQR (không cần backend).</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth" id="auth" aria-hidden="true">
+      <div class="auth__backdrop" data-close-auth></div>
+      <div class="auth__panel" role="dialog" aria-modal="true" aria-label="Đăng nhập">
+        <div class="auth__head">
+          <div class="auth__title">
+            <span class="logo__mark"></span>
+            <span class="auth__titleText">Tài khoản Mô hình in 3D</span>
+          </div>
+          <button class="icon-btn" type="button" data-close-auth aria-label="Đóng">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="auth__tabs" role="tablist" aria-label="Chọn chế độ">
+          <button class="auth__tab is-active" type="button" data-auth-tab="login" role="tab" aria-selected="true">
+            Đăng nhập
+          </button>
+          <button class="auth__tab" type="button" data-auth-tab="register" role="tab" aria-selected="false">
+            Đăng ký
+          </button>
+        </div>
+
+        <div class="auth__body">
+          <form class="auth__form" id="loginForm" novalidate>
+            <label class="field">
+              <span class="field__label">Email</span>
+              <input class="field__input" name="email" type="email" placeholder="ban@email.com" autocomplete="email" />
+              <span class="field__error" data-auth-error-for="loginEmail"></span>
+            </label>
+            <label class="field">
+              <span class="field__label">Mật khẩu</span>
+              <input class="field__input" name="password" type="password" placeholder="••••••••" autocomplete="current-password" />
+              <span class="field__error" data-auth-error-for="loginPassword"></span>
+            </label>
+            <button class="btn btn--primary btn--block" type="submit">
+              Đăng nhập
+              <i class="fa-solid fa-right-to-bracket"></i>
+            </button>
+            <div class="auth__hint">
+              Chưa có tài khoản? Chọn tab Đăng ký để tạo tài khoản (demo localStorage).
+            </div>
+          </form>
+
+          <form class="auth__form is-hidden" id="registerForm" novalidate>
+            <label class="field">
+              <span class="field__label">Họ và tên</span>
+              <input class="field__input" name="fullName" type="text" placeholder="Nhập họ tên" autocomplete="name" />
+              <span class="field__error" data-auth-error-for="regName"></span>
+            </label>
+            <label class="field">
+              <span class="field__label">Email</span>
+              <input class="field__input" name="email" type="email" placeholder="ban@email.com" autocomplete="email" />
+              <span class="field__error" data-auth-error-for="regEmail"></span>
+            </label>
+            <label class="field">
+              <span class="field__label">Mật khẩu</span>
+              <input class="field__input" name="password" type="password" placeholder="Tối thiểu 6 ký tự" autocomplete="new-password" />
+              <span class="field__error" data-auth-error-for="regPassword"></span>
+            </label>
+            <label class="field">
+              <span class="field__label">Nhập lại mật khẩu</span>
+              <input class="field__input" name="confirmPassword" type="password" placeholder="Nhập lại mật khẩu" autocomplete="new-password" />
+              <span class="field__error" data-auth-error-for="regConfirm"></span>
+            </label>
+            <button class="btn btn--primary btn--block" type="submit">
+              Tạo tài khoản
+              <i class="fa-solid fa-user-plus"></i>
+            </button>
+            <div class="auth__hint">Không dùng máy chủ. Dữ liệu lưu ở trình duyệt của bạn.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <div class="lightbox__backdrop" data-close-lightbox></div>
+      <div class="lightbox__panel" role="dialog" aria-modal="true" aria-label="Xem ảnh sản phẩm">
+        <div class="lightbox__head">
+          <div class="lightbox__title" id="lightboxTitle">Ảnh sản phẩm</div>
+          <button class="icon-btn" type="button" data-close-lightbox aria-label="Đóng">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="lightbox__body">
+          <img class="lightbox__img" id="lightboxImg" alt="" loading="lazy" />
+        </div>
+      </div>
+    </div>
+
+    <div class="payment" id="payment" aria-hidden="true">
+      <div class="payment__backdrop" data-close-payment></div>
+      <div class="payment__panel" role="dialog" aria-modal="true" aria-label="Thanh toán">
+        <div class="payment__head">
+          <div class="payment__title">
+            <i class="fa-solid fa-credit-card"></i>
+            <span>Thanh toán</span>
+          </div>
+          <button class="icon-btn" type="button" data-close-payment aria-label="Đóng">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="payment__body">
+          <div class="payment__methods" role="tablist" aria-label="Chọn phương thức thanh toán">
+            <button class="payment__method is-active" type="button" data-pay-method="transfer" role="tab" aria-selected="true">
+              Chuyển khoản (QR)
+            </button>
+            <button class="payment__method" type="button" data-pay-method="cash" role="tab" aria-selected="false">
+              Tiền mặt (COD)
+            </button>
+          </div>
+          <div class="payment__grid">
+            <div class="payment__qr card" id="paymentTransferBox">
+              <div class="payment__qrTitle">Quét QR để chuyển khoản</div>
+              <img class="payment__qrImg" id="paymentQrImg" alt="VietQR" loading="lazy" />
+              <div class="payment__qrHint">Mở app ngân hàng → Quét QR → Kiểm tra đúng số tiền.</div>
+            </div>
+            <div class="payment__qr card is-hidden" id="paymentCashBox">
+              <div class="payment__qrTitle">Thanh toán tiền mặt (COD)</div>
+              <div class="payment__qrHint">
+                Bạn sẽ thanh toán bằng tiền mặt khi nhận hàng. Vui lòng điền thông tin nhận hàng để tạo đơn.
+              </div>
+              <div class="payment__qrHint">
+                Sau khi đặt COD, shop sẽ gọi xác nhận trước khi giao.
+              </div>
+            </div>
+            <div class="payment__info card">
+              <div class="payment__infoTitle" id="paymentInfoTitle">Thông tin chuyển khoản</div>
+              <div id="paymentTransferInfo">
+                <div class="payment__rows">
+                  <div class="payment__row"><span>Ngân hàng</span><strong id="payBank">MB Bank</strong></div>
+                  <div class="payment__row"><span>Số tài khoản</span><strong id="payAcc">0904956291</strong></div>
+                  <div class="payment__row"><span>Chủ tài khoản</span><strong id="payName">LE VAN MANH</strong></div>
+                  <div class="payment__row"><span>Số tiền</span><strong id="payAmount">0 ₫</strong></div>
+                  <div class="payment__row"><span>Nội dung</span><strong id="payNote">Mô hình</strong></div>
+                </div>
+                <div class="payment__rows">
+                  <label class="field">
+                    <span class="field__label">Số điện thoại</span>
+                    <input class="field__input" id="transferPhone" type="tel" placeholder="090..." autocomplete="tel" inputmode="tel" />
+                  </label>
+                  <label class="field">
+                    <span class="field__label">Địa chỉ nhận hàng</span>
+                    <input class="field__input" id="transferAddress" type="text" placeholder="Số nhà, đường, phường/xã, quận/huyện, tỉnh/thành" autocomplete="street-address" />
+                  </label>
+                </div>
+                <div class="payment__actions">
+                  <button class="btn btn--outline btn--mini" type="button" data-copy="acc">
+                    Sao chép số TK
+                    <i class="fa-regular fa-copy"></i>
+                  </button>
+                  <button class="btn btn--outline btn--mini" type="button" data-copy="note">
+                    Sao chép nội dung
+                    <i class="fa-regular fa-copy"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="is-hidden" id="paymentCashInfo">
+                <div class="payment__rows">
+                  <label class="field">
+                    <span class="field__label">Họ và tên</span>
+                    <input class="field__input" id="codFullName" type="text" placeholder="Nhập họ tên" autocomplete="name" />
+                  </label>
+                  <label class="field">
+                    <span class="field__label">Số điện thoại</span>
+                    <input class="field__input" id="codPhone" type="tel" placeholder="090..." autocomplete="tel" inputmode="tel" />
+                  </label>
+                  <label class="field">
+                    <span class="field__label">Địa chỉ nhận hàng</span>
+                    <input class="field__input" id="codAddress" type="text" placeholder="Số nhà, đường, phường/xã, quận/huyện, tỉnh/thành" autocomplete="street-address" />
+                  </label>
+                  <label class="field">
+                    <span class="field__label">Ghi chú (tuỳ chọn)</span>
+                    <input class="field__input" id="codNote" type="text" placeholder="Thời gian nhận, yêu cầu đóng gói..." />
+                  </label>
+                </div>
+              </div>
+              <div class="payment__order">
+                <div class="payment__orderTitle">Đơn hàng</div>
+                <div class="payment__orderItems" id="paymentItems"></div>
+                <div class="payment__orderFoot">
+                  <div class="payment__orderTotal"><span>Tổng</span><strong id="paymentTotal">0 ₫</strong></div>
+                  <button class="btn btn--primary btn--block" type="button" data-paid>
+                    Tôi đã chuyển khoản
+                    <i class="fa-solid fa-circle-check"></i>
+                  </button>
+                  <button class="btn btn--primary btn--block is-hidden" type="button" data-cod-place>
+                    Đặt hàng COD
+                    <i class="fa-solid fa-truck-fast"></i>
+                  </button>
+                  <div class="payment__fineprint" id="paymentFineprint">Sau khi chuyển khoản, vui lòng liên hệ để xác nhận đơn.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="admin" id="admin" aria-hidden="true">
+      <div class="admin__backdrop" data-close-admin></div>
+      <div class="admin__panel" role="dialog" aria-modal="true" aria-label="Quản trị sản phẩm">
+        <div class="admin__head">
+          <div class="admin__title">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <span>Quản trị sản phẩm</span>
+          </div>
+          <button class="icon-btn" type="button" data-close-admin aria-label="Đóng">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="admin__body">
+          <div class="admin__grid">
+            <form class="card admin-form" id="adminProductForm" novalidate>
+              <div class="admin-cloud">
+                <div class="admin-cloud__title">Cloud Supabase</div>
+                <div class="admin-cloud__row">
+                  <input class="field__input" id="sbEmail" type="email" placeholder="Email admin (Supabase)" autocomplete="email" />
+                  <input class="field__input" id="sbPassword" type="password" placeholder="Mật khẩu (Supabase)" autocomplete="current-password" />
+                </div>
+                <div class="admin-cloud__row">
+                  <button class="btn btn--outline btn--mini" type="button" data-sb-login>Đăng nhập Cloud</button>
+                  <button class="btn btn--outline btn--mini" type="button" data-sb-logout>Đăng xuất Cloud</button>
+                  <span class="admin-cloud__status" id="sbStatus">Cloud: Chưa cấu hình</span>
+                </div>
+              </div>
+              <div class="admin-form__title" id="adminFormTitle">Thêm sản phẩm</div>
+              <label class="field">
+                <span class="field__label">Tên sản phẩm</span>
+                <input class="field__input" name="name" type="text" placeholder="Ví dụ: Mô hình Goku..." />
+              </label>
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Giá (VND)</span>
+                  <input class="field__input" name="price" type="number" inputmode="numeric" placeholder="329000" />
+                </label>
+                <label class="field">
+                  <span class="field__label">Rating (0–5)</span>
+                  <input class="field__input" name="rating" type="number" step="0.1" min="0" max="5" placeholder="4.8" />
+                </label>
+              </div>
+              <label class="field">
+                <span class="field__label">Link ảnh (URL hoặc đường dẫn file)</span>
+                <input class="field__input" name="img" type="text" placeholder="./san-pham.jpg hoặc https://..." />
+              </label>
+              <label class="field">
+                <span class="field__label">Upload ảnh trực tiếp</span>
+                <input class="field__input" name="imageFile" type="file" accept="image/*" />
+              </label>
+              <div class="admin-form__preview is-hidden" id="adminImgPreviewWrap">
+                <img class="admin-form__previewImg" id="adminImgPreview" alt="Ảnh xem trước" />
+              </div>
+              <label class="field">
+                <span class="field__label">Ảnh dự phòng (fallback)</span>
+                <input class="field__input" name="fallbackImg" type="text" placeholder="https://..." />
+              </label>
+              <label class="admin-form__check">
+                <input type="checkbox" name="inStock" checked />
+                <span>Còn hàng</span>
+              </label>
+              <button class="btn btn--primary btn--block" type="submit">
+                Thêm sản phẩm
+                <i class="fa-solid fa-plus"></i>
+              </button>
+              <button class="btn btn--outline btn--block is-hidden" type="button" data-admin-cancel>
+                Hủy sửa
+                <i class="fa-solid fa-rotate-left"></i>
+              </button>
+              <div class="admin-form__hint">Sản phẩm sẽ lưu trên Cloud (Supabase) để khách hàng xem được. Nếu Cloud chưa cấu hình/đăng nhập thì tạm lưu trên trình duyệt (localStorage).</div>
+            </form>
+
+            <div class="card admin-list">
+              <div class="admin-list__head">
+                <div class="admin-list__title">Danh sách sản phẩm</div>
+                <div class="admin-list__headActions">
+                  <button class="btn btn--outline btn--mini" type="button" data-admin-export>
+                    Xuất dữ liệu
+                    <i class="fa-solid fa-file-export"></i>
+                  </button>
+                  <button class="btn btn--outline btn--mini" type="button" data-admin-import>
+                    Nhập dữ liệu
+                    <i class="fa-solid fa-file-import"></i>
+                  </button>
+                  <button class="btn btn--outline btn--mini" type="button" data-admin-reset>
+                    Reset về mặc định
+                    <i class="fa-solid fa-trash"></i>
+                  </button>
+                  <input type="file" accept="application/json" id="adminImportFile" style="display:none" />
+                </div>
+              </div>
+              <div class="admin-list__items" id="adminProducts"></div>
+              <div class="admin-list__hint">Sửa được cả sản phẩm mặc định và sản phẩm admin thêm.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="float-contact" aria-label="Liên hệ nhanh">
+      <a class="float-contact__btn float-contact__btn--zalo" href="https://zalo.me/0904956291" target="_blank" rel="noopener noreferrer" aria-label="Zalo 0904956291">
+        <i class="fa-solid fa-comment-dots"></i>
+      </a>
+      <a class="float-contact__btn float-contact__btn--phone" href="tel:0904956291" aria-label="Gọi 0904956291">
+        <i class="fa-solid fa-phone"></i>
+      </a>
+      <a class="float-contact__btn float-contact__btn--fb" href="https://www.facebook.com/van.manh.918568" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+    </div>
+
+    <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+    <iframe name="order_iframe" title="Đơn hàng" style="display:none"></iframe>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
